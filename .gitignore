@@ -1,0 +1,9 @@
+data/
+site/
+geo-cache.json
+geo-cache.json.tmp
+abuse-cache.json
+abuse-cache.json.tmp
+keys.json
+publicar-github/
+__pycache__/
